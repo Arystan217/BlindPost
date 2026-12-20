@@ -94,3 +94,7 @@ BlindPost implements the browser credit flow, invoice and receipt validation, SQ
 Related prior art includes [BlindVault](https://github.com/rawbytedev/blindvault), the [Zcash shielded messaging RFI](https://forum.zcashcommunity.com/t/rfi-shielded-messaging-not-your-keys-not-your-messages/45587), [Ursa Chat](https://forum.zcashcommunity.com/t/what-if-private-messaging-was-completely-future-proof-introducing-ursa-chat/56670), [Zunker Post](https://github.com/zunkerlabs/post) and [SIWZ](https://siwz.vercel.app/). BlindPost uses its own application code and design.
 
 Both BlindPost team members collaborated on the project concept and direction, reviewed implementation decisions, tested and validated the application, supervised the demo and prepared hackathon submission. OpenAI Codex assisted with the architecture, implementation, tests, debugging, and documentation.
+
+## Demo
+
+**Video link** — [BlindPost demo on Telegram](https://t.me/zcashkz/595/1685).
