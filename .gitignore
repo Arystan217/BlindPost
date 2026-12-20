@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.blindpost/
+.env
+.env.*
+!.env.example
+private-test-wallet*/
+*.sqlite*
+*.pem
+*.pkcs8
+*.cookie
+blindpost-credit*.json
+playwright-report/
+test-results/
